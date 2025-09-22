@@ -26,5 +26,4 @@ The user chooses an option:
 For choices 1–4, it asks two numbers, performs the operation using the respective method, and prints the result.
 
 For choice 5, it exits the loop and ends the program.
-
-👉 In short: It’s an interactive calculator using methods, switch-case, and Scanner input.
+It’s an interactive calculator using methods, switch-case, and Scanner input.
